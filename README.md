@@ -59,7 +59,9 @@ The model performance can be evaluated using:
 - Root Mean Squared Error (RMSE)
 - R² Score
 
+## 🎯 Project Objective
 
+The main objective is to develop a machine learning model that predicts median house values based on housing characteristics and helps understand the factors influencing housing prices.
 
 ## 👩‍💻 Author
 
